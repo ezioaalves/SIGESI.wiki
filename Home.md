@@ -17,16 +17,16 @@
 Essa wiki atua como o repositório central de conhecimento do projeto e o "Diário de Bordo" oficial.
 
 * ### [I. Termo de Abertura & Visão do Projeto](./Termo-de-Abertura.md)
-    * [cite_start]_Contém o escopo, os objetivos e os requisitos do projeto._ 
+    * _Contém o escopo, os objetivos e os requisitos do projeto._ 
 
 * ### [II. Arquitetura Técnica & Design](./Arquitetura-Tecnica.md)
-    * [cite_start]_Detalha os diagramas, a stack de tecnologia e a justificativa do design do sistema._ 
+    * _Detalha os diagramas, a stack de tecnologia e a justificativa do design do sistema._ 
 
 * ### [III. Gerenciamento do Projeto & Desenvolvimento](./Gerenciamento-do-Projeto.md)
-    * [cite_start]_Esboça as metodologias, o controle de versão, CI/CD, cronogramas e a análise de risco._ 
+    * _Esboça as metodologias, o controle de versão, CI/CD, cronogramas e a análise de risco._ 
 
 * ### [IV. Garantia de Qualidade & Plano de Testes](./Plano-de-Testes.md)
-    * [cite_start]_Define a estratégia para os testes de software, os casos de teste e as métricas de qualidade._ 
+    * _Define a estratégia para os testes de software, os casos de teste e as métricas de qualidade._ 
 
 ---
 
