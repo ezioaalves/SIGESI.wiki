@@ -32,8 +32,8 @@ Essa wiki atua como o repositório central de conhecimento do projeto e o "Diár
 
 ## Recursos Essenciais & Links
 
-* **Repositório GitHub:** `[Link para o repositório]`
-* [cite_start]**Quadro Kanban (Atividades do Projeto):** `[Link para o Quadro do GitHub Projects]`
+* **Repositório GitHub:** [Link para o repositório](https://github.com/ezioaalves/SIGESI)
+* **Quadro Kanban (Atividades do Projeto):** [Link para o Quadro do GitHub Projects](https://github.com/users/ezioaalves/projects/3)
 * **Slides da Apresentação:** `[Link para os slides da apresentação]`
 
 ---
@@ -42,5 +42,5 @@ Essa wiki atua como o repositório central de conhecimento do projeto e o "Diár
 
 | Entrega | Descrição | Data Limite |
 | :--- | :--- | :--- |
-| **1ª Entrega** | Apresentação Inicial (Planejamento e Arquitetura) | [cite_start]`20 de Outubro de 2025`|
-| **2ª Entrega** | Apresentação Final (Produto Desenvolvido) | [cite_start]`XX/XX/2025`|
+| **1ª Entrega** | Apresentação Inicial (Planejamento e Arquitetura) | `20 de Outubro de 2025`|
+| **2ª Entrega** | Apresentação Final (Produto Desenvolvido) | `XX/XX/2025`|
