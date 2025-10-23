@@ -16,7 +16,7 @@
 
 Essa wiki atua como o repositório central de conhecimento do projeto e o "Diário de Bordo" oficial.
 
-* ### [I. Termo de Abertura & Visão do Projeto](./Termo-de-Abertura.md)
+* ### [I. Termo de Abertura & Visão do Projeto](./Termo-de-Abertura)
     * _Contém o escopo, os objetivos e os requisitos do projeto._ 
 
 * ### [II. Arquitetura Técnica & Design](./Arquitetura-Tecnica.md)
